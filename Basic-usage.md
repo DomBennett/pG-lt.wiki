@@ -8,13 +8,13 @@ At its most basic, all that is required for pG-lt to run is a list of taxonomic 
         -- list2.txt
 ```
 
-To then run pG-lt, open a terminal/command prompt and type from the `parent_directory/`:
+To then run pG-lt, open a terminal/command prompt, navigate to the `parent_directory/` and type:
 
 ```
 run_pglt.py -e [YOUR EMAIL]
 ```
 
-This will then initiate the pG-lt pipeline which will run each of the lists of names sequentially for each stage. The only parameter you need to supply is your email, with the `-e`, to inform NCBI of who is downloading sequence data.
+This will initiate the pG-lt pipeline which will run each of the lists of names sequentially for each stage. The only parameter you must supply is your email, with the `-e` -- this informs NCBI of who is downloading sequence data.
 
 After a successful run, you will find the results of each stage saved in stage folders for each of the lists, like so:
 
@@ -46,7 +46,7 @@ After a successful run, you will find the results of each stage saved in stage f
             -- taxontree.tre
 ```
 
-Mass phylogeny estimation trees are held in `distirbution.tre` and the majority-rule consensus tree (without branch lengths) is held in `consensus.tre`
+The distributions of generated trees are held in `distirbution.tre` and the majority-rule consensus tree (without branch lengths) is held in `consensus.tre`
 
 And.... that's it!
 
