@@ -1,6 +1,6 @@
 ## Welcome to the pG-lt wiki!
 
-pG-lt generates phylogenies for multiple lists of names (100+) with minimal human input.
+pG-lt generates phylogenies from just lists of names with minimal human input.
 
 ### Quick install and usage
 
