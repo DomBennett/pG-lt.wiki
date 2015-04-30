@@ -10,7 +10,7 @@ These parameters are provided by saving them in a comma-separated text file call
 * `thoroughness`: the search thoroughness for sequences on Genbank, 1 will only search within the gene field name, 2 will search within titles and 3 will search the entire record. All searches will exclude 'predicted', 'unverified' and entire genomic sequences. Default 3. (N.B. RNA sequences are not documented in Genbank in the 'gene' field name, a download thoroughness of 2 for RNA genes will result in no sequences downloaded.)
 * `parentid`: the parent taxonomic ID for all names in the list given, use the [NCBI taxonomy browser](http://www.ncbi.nlm.nih.gov/Taxonomy/taxonomyhome.html/). Providing one is optional, but will improve taxonomic name resolution. Nothing given in default.
 * `outgroupid`: the taxonomic ID of the user defined outgroup, again use [NCBI taxonomy browser](http://www.ncbi.nlm.nih.gov/Taxonomy/taxonomyhome.html/). By default pG-lt will search for the most sequence rich sister group to the parent ID.
-* `maxtrys`: the maximum number of sequential failures to produce trees in the phylogeny stage before quitting. Default 100.
+* `maxtrys`: the maximum number of sequential failures to produce trees in the phylogeny stage before quitting. Default 1000.
 * `rttstat`: the maximum variance in the root-to-tip distances expected for a phylogeny as measured by the coefficient of variation. Default 0.5 (as determined [here](https://github.com/DomBennett/PREDICTS-PD/blob/master/sanity_checks/rtt_stats.R))
 * `constraint`: whether or not to constrain the trees by NCBI's taxonomy. 1 - without, 2 - with, 3 - both. Default 3.
 * `minspecies`: the minimum number of species from which to build a tree. Minimum 5. Default 5.
