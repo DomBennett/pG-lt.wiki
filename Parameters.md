@@ -19,7 +19,7 @@ These parameters are provided by saving them in a comma-separated text file call
 * `target_ngenes`: the target number of genes to download sequences for. pG-lt aims to download only the genes that represent as many names as possible. Sometimes there may be many genes which have sequences but represent few names. To prevent unnecessary downloads and speed the download stage set this to a low number. Default 6.
 * `maxpn`: the maximum proportion of Ns (ambiguous nucleotide identities) in an acceptable sequence. Default 0.1.
 * `votesize`: the size of the seed when filtering names and genes that have many matching sequences. When there are many matching sequences, instead of downloading all, the filtering step takes a random `votesize` number of sequences and aligns them. If all the sequences overlap, they are saved for the alignment step. Set a high `votesize` if you expect downloaded sequences to contain many non-overlapping sequences. Default 10.
-* `maxvotetrys`: the maximum number of attempts to filter downloaded sequences by consensus voting.
+* `maxvotetrys`: the maximum number of attempts to filter downloaded sequences by consensus voting. Default 100.
 * `taxonomic_constraint`: if constraining, the ranks in the taxonomic by which to constrain. This must be named ranks in increasing order separated by hypens based on the NCBI taxonomy. Default 'family-order-class-phylum-kingdom-superkingdom'.
 
 ## Gene parameters
