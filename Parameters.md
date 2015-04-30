@@ -1,4 +1,4 @@
-*Warning: pG-lt currently doesn't run any parameter checks. Please make sure you specify expected values to avoid disappointment. For example, specifying `thoroughness` ranges from 1-3, giving 4 will cause an error.*
+*Warning: pG-lt currently doesn't run any parameter checks. Please make sure you specify expected values to avoid disappointment. For example, `thoroughness` ranges from 1-3, giving 4 will cause an error.*
 
 ## General parameters
 
