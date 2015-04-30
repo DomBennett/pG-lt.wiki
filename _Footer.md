@@ -1,1 +1,1 @@
-<-- Home | Basic usage -->
+<-- [Home](https://github.com/DomBennett/pG-lt/wiki/Home) | [Basic usage](https://github.com/DomBennett/pG-lt/wiki/Basic-usage) -->
