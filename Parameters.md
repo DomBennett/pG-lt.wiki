@@ -23,3 +23,21 @@ These parameters are provided by saving them in a comma-separated text file call
 * `taxonomic_constraint`: if constraining, the ranks in the taxonomic by which to constrain. This must be named ranks in increasing order separated by hypens based on the NCBI taxonomy. Default 'family-order-class-phylum-kingdom-superkingdom'.
 
 ## Gene parameters
+
+These parameters are provided by saving them in a comma-separated text file called `gene_parameters.csv` in every `list_folder`. Only the genes provided in `gene_parameters.csv` will be searched. For a given gene, all or none of the parameters may be provided, those that are not will be filled in using default values (provided the gene is listed in the default gene parameters). Each row must be the name of a gene and each of the headings must be parameter names. See the default [`parameters.csv`](https://github.com/DomBennett/pG-lt/blob/master/pglt/gene_parameters.csv) for a template and to see defaults.
+
+* `gene`: pG-lt name of the gene.
+* `names`: alternative synonyms by which the gene is known. If you're adding a new gene, try different searches on Genbank to find alternative names.
+* `group`: name of the taxonomic group that has the gene.
+* `taxid`: NCBI taxonomic ID of the group.
+* `minlen`: the minimum length for a sequence downloaded.
+* `maxlen`: the maximum length for a sequence downloaded.
+* `mingaps`: the minimum number of gaps (ignoring extensions).
+* `minoverlap`: the minimum average number of overlapping sequences over the whole alignment.
+* `maxfails`: the maximum number of times a sequence has participated in a failed alignment before it is dropped from the iterative alignment process.
+* `maxtrys`: the maximum number of attempts to align the gene before giving up.
+* `minseedsize`: the minimum size of a seed during the iterative alignment process.
+* `maxseedsize`: the maximum size of a seed during the iterative alignment process.
+* `maxseedtrys`: the maximum number of attempts with a seed before giving up.
+* `partition`: whether to partition the gene, mt for partitioning using the mitochondrial DNA code (Eukaryotes only) or false. (Nuclear DNA code partitioning not available.)
+* `type`: label of the type of gene
