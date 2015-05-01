@@ -27,7 +27,7 @@ To tell pG-lt where these dependencies are, you must run `pglt_set_dependencies.
 
 For example, to set the above dependencies on my machine I typed:
 
-```
+```{bash}
 pglt_set_dependencies.py -mafft /usr/local/bin/mafft -raxml /usr/bin/raxml -blast /usr/local/ncbi/blast/bin/blastn
 ```
 
