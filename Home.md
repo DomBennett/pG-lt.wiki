@@ -18,7 +18,7 @@ run_pglt.py -e [YOUR EMAIL ADDRESS] &
 If the above didn't make much sense to you or you want to find out more. Visit these pages:
 
 * [Installation](https://github.com/DomBennett/pG-lt/wiki/Installation)
-* [Help on installing dependencies](https://github.com/DomBennett/pG-lt/wiki/Installing-dependencies)
+* [Installing external programs](https://github.com/DomBennett/pG-lt/wiki/Installing-external-programs)
 * [Setting dependencies](https://github.com/DomBennett/pG-lt/wiki/Setting-dependencies)
 * [Basic usage](https://github.com/DomBennett/pG-lt/wiki/Basic-usage)
 * [Examples](https://github.com/DomBennett/pG-lt/wiki/Examples)
