@@ -24,7 +24,7 @@ These parameters are provided by saving them in a comma-separated text file call
 
 ## Gene parameters
 
-These parameters are provided by saving them in a comma-separated text file called `gene_parameters.csv` in every `list_folder`. Only the genes provided in `gene_parameters.csv` will be searched. For a given gene, all or none of the parameters may be provided, those that are not will be filled in using default values (provided the gene is listed in the default gene parameters). Each row must be the name of a gene and each of the headings must be parameter names. See the default [`parameters.csv`](https://github.com/DomBennett/pG-lt/blob/master/pglt/gene_parameters.csv) for a template and to see defaults.
+These parameters are provided by saving them in a comma-separated text file called `gene_parameters.csv` in every `list_folder`. Only the genes provided in `gene_parameters.csv` will be searched. For a given gene, all or none of the parameters may be provided, those that are not will be filled in using default values (provided the gene is listed in the default gene parameters). Each row must be the name of a gene and each of the headings must be parameter names. See the default [`gene_parameters.csv`](https://github.com/DomBennett/pG-lt/blob/master/pglt/gene_parameters.csv) for a template and to see defaults.
 
 * `gene`: pG-lt name of the gene.
 * `names`: alternative synonyms by which the gene is known. If you're adding a new gene, try different searches on Genbank to find alternative names.
