@@ -12,7 +12,7 @@ For Ubuntu users you can simply:
 sudo apt-get install raxmlHPC
 ```
 
-The above may not install the latest version of RAxML.
+(But this above may not install the latest version of RAxML.)
 
 Otherwise, you will need to download the [RAxML zipped folder](https://github.com/stamatak/standard-RAxML/archive/master.zip) and compile an executable. You can copy this executable to the system path (if you know how) or store the executable into a programs folder and tell pG-lt where it can find it using: `pglt_set_dependencies.py -raxml [PATH-TO-RAXML]/raxml`. Otherwise, if it is on your system path use `which raxml` to find where it is installed.
 
