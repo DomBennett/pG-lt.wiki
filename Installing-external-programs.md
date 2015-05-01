@@ -16,7 +16,7 @@ Click [here](http://mafft.cbrc.jp/alignment/software/windows_without_cygwin.html
 
 Note Windows MAFFT does not support qinsi and xinsi.
 
-## [BLASTN]
+## Nucleotide BLAST
 
 ### Windows
 
