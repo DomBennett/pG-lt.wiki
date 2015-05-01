@@ -26,7 +26,26 @@ Click [here](https://github.com/stamatak/standard-RAxML/archive/master.zip) to d
 
 ## UNIX
 
+For Mac users you can install using `.pkg` available [here](http://mafft.cbrc.jp/alignment/software/macstandard.html).
 
+For Ubuntu users you can:
+
+```{bash}
+sudo apt-get install mafft
+```
+
+Otherwise follow these [instructions](http://mafft.cbrc.jp/alignment/software/linux.html) for other Linux distributions.
+
+Once installed use each of the following to point pG-lt to the installations of the different MAFFT executables:
+
+```{bash}
+# for mafft
+pglt_set_dependencies.py -mafft [PATH-TO-MAFFT]
+# for mafft-xinsi
+pglt_set_dependencies.py -mafftx [PATH-TO-MAFFTX]
+# for mafft-qinsi
+pglt_set_dependencies.py -mafftq [PATH-TO-MAFFTQ]
+```
 
 ### Windows
 
