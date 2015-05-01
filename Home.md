@@ -26,4 +26,3 @@ If the above didn't make much sense to you or you want to find out more. Visit t
 * [Advanced usage](https://github.com/DomBennett/pG-lt/wiki/Advanced-usage)
 * [Parameter descriptions](https://github.com/DomBennett/pG-lt/wiki/Parameters)
 * [Running on the HPC](https://github.com/DomBennett/pG-lt/wiki/HPC)
-* [pG-lt future](https://github.com/DomBennett/pG-lt/wiki/Future)
