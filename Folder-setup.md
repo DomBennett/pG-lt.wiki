@@ -1,1 +1,4 @@
-Lists of names in different folders
+Each list of names you would like to generate phylogenies must be held in a separate folder can called `names.txt`. When pG-lt is run, it will search the current directory for all folders that contain files called `names.txt`. pG-lt will also search for the additional files `parameters.csv` and `gene_parameters.csv` for specific parameters involved in the estimating of a phylogeny for that list. If no `parameters.csv` or `gene_parameters.csv` are provided then defaults will be used.
+
+* See [basic usage](https://github.com/DomBennett/pG-lt/wiki/Basic-usage) for a quick guide on running setup folders.
+* See [examples](https://github.com/DomBennett/pG-lt/wiki/Examples) to trial some example names with expected phylogenies on your machine.
