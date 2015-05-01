@@ -1,1 +1,10 @@
-This is the hardest part!
+*This is the hardest part of getting pG-lt setup! I can only offer help and general advice on how to get these programs installed, not many of them have simple download-and-double-click installs. So, if you don't already have them installed I'd thoroughly recommend taking your time, making yourself a cup of tea and preparing yourself for Luddite-esque anti-computer fury.*
+
+## Windows users
+
+### [RAxML](https://github.com/stamatak/standard-RAxML)
+
+First, check your bits! Type `dxdiag` into the Windows start button and press enter. You should get a box that appears and tells you about your machine. If you have a 32-bit version of Windows, I'm sorry but there are no executables of RAxML that will run for you (you'll only be able to run stages 1 to 3 in the pG-lt pipeline). If it's 64-bit, then you're good.
+
+Click [here](https://github.com/stamatak/standard-RAxML/archive/master.zip) to download the latest version of RAxML. Unzip the folder, and navigate to the 'Windows executables' folder. Choose an executable (if you don't know which one to choose, stick with raxmlHPC, otherwise read the manual) and copy it to a suitable folder where you keep programs. To find out its path, right-click and select properties. Copy the absolute path and add it to pG-lt using `pglt_set_dependencies.py`. (Use the right-click to paste in command prompt.).
+
