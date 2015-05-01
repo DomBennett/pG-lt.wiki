@@ -20,4 +20,4 @@ Note Windows MAFFT does not support qinsi and xinsi.
 
 ### Windows
 
-Follow these [instructions](http://www.ncbi.nlm.nih.gov/books/NBK52637/) to install. Then use `where blastn` to find the path to blastn. Add to pG-lt with `pglt_set_dependencies.py -blastn [PATH-TO-BLASTN]\blastn`.
+Follow these [instructions](http://www.ncbi.nlm.nih.gov/books/NBK52637/) to install. Then use `where blastn` in command prompt to find the path to blastn. Add to pG-lt with `pglt_set_dependencies.py -blastn [PATH-TO-BLASTN]\blastn`.
