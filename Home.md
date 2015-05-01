@@ -24,5 +24,6 @@ If the above didn't make much sense to you or you want to find out more. Visit t
 * [Examples](https://github.com/DomBennett/pG-lt/wiki/Examples)
 * [Folder setup](https://github.com/DomBennett/pG-lt/wiki/Folder-setup)
 * [Advanced usage](https://github.com/DomBennett/pG-lt/wiki/Advanced-usage)
+* [How it works](https://github.com/DomBennett/pG-lt/wiki/How-it-works)
 * [Parameter descriptions](https://github.com/DomBennett/pG-lt/wiki/Parameters)
 * [Running on the HPC](https://github.com/DomBennett/pG-lt/wiki/HPC)
