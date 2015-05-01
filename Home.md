@@ -21,6 +21,7 @@ If the above didn't make much sense to you or you want to find out more. Visit t
 * [Help on installing dependencies](https://github.com/DomBennett/pG-lt/wiki/Installing-dependencies)
 * [Setting dependencies](https://github.com/DomBennett/pG-lt/wiki/Setting-dependencies)
 * [Basic usage](https://github.com/DomBennett/pG-lt/wiki/Basic-usage)
+* [Examples](https://github.com/DomBennett/pG-lt/wiki/Examples)
 * [Folder setup](https://github.com/DomBennett/pG-lt/wiki/Folder-setup)
 * [Advanced usage](https://github.com/DomBennett/pG-lt/wiki/Advanced-usage)
 * [Parameter descriptions](https://github.com/DomBennett/pG-lt/wiki/Parameters)
