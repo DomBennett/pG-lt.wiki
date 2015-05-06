@@ -3,7 +3,7 @@ pG-lt aims to be an automated phylogeny generating pipeline. To this end, it use
 pG-lt's pipeline has four stages: names resolution, sequence download, sequence alignment and phylogeny generation.
 
 
-## 1. Names resolution
+### 1. Names resolution
 
 Large lists of names will always have spelling errors. Furthermore taxonomic names are not always definitive, there are often synonyms and defunct names in use. To account for this, pG-lt first runs all names against [Global Names Resolver](http://resolver.globalnames.biodinfo.org/), an API for fuzzy-matching names found in taxonomic databases on the web.
 
@@ -12,5 +12,17 @@ pG-lt matches names to NCBI taxonomic IDs (TIDs). To maximise sequence download,
 At this stage, pG-lt will use the downloaded taxonomic information for each name to generate a taxonomic tree for use as a constraint tree -- if specified by the user. By default, the taxonomic tree will be resolved from the family level up, this can be changed by the user by specifying the ranks used with the `taxonomic_constraint` -- see the [parameters page](https://github.com/DomBennett/pG-lt/wiki/Parameters).
 
 pG-lt uses the python package `taxon-names-resovler` at this stage. For more details on how it works, visit its [wiki](https://github.com/DomBennett/TaxonNamesResolver/wiki/How-does-it-work%3F).
+
+### 2. Download
+
+Sequences are downloaded from Genbank by gene by TID. Genes for download are automatically identified by pG-lt using the default [gene parameters](https://github.com/DomBennett/pG-lt/blob/master/pglt/gene_parameters.csv), if none are given.
+
+pG-lt will first perform a strict search in Genbank, searching only the gene name taxonomic ID search fields. If no sequences are found, it then loosens its strictness by searching other field names. In cases, where large numbers of sequences match the search criteria (e.g. a search for humans and COI returns very large numbers of sequences), pG-lt filters out sequences by returning only those that overlap with `votesize` number of sequences using BLAST.
+
+Often, genes stored in Genbank are not overlapping, sequences may represent different sections of the same gene. To avoid this problem, pG-lt ensures that sequences downloaded overlap by using BLAST to identify unique clusters among all sequences downloaded for a single gene. Separate clusters are saved separately to prevent alignment between non-overlapping sequences. Any sequences that do not form part of a cluster are discarded.
+
+### 3. Alignment
+
+
 
 ![pG-lt framework](https://raw.githubusercontent.com/DomBennett/pG-lt/master/misc/pG-lt%20framework.jpg "pG-lt framework")
