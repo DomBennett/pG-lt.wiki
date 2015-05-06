@@ -11,6 +11,6 @@ pG-lt matches names to NCBI taxonomic IDs (TIDs). To maximise sequence download,
 
 At this stage, pG-lt will use the downloaded taxonomic information for each name to generate a taxonomic tree for use as a constraint tree -- if specified by the user. By default, the taxonomic tree will be resolved from the family level up, this can be changed by the user by specifying the ranks used with the `taxonomic_constraint` -- see the [parameters page](https://github.com/DomBennett/pG-lt/wiki/Parameters).
 
-pG-lt uses the python package `taxon-names-resovler` at this stage. For more details on how it works, visit its [wiki](https://github.com/DomBennett/TaxonNamesResolver/wiki).
+pG-lt uses the python package `taxon-names-resovler` at this stage. For more details on how it works, visit its [wiki](https://github.com/DomBennett/TaxonNamesResolver/wiki/How-does-it-work%3F).
 
 ![pG-lt framework](https://raw.githubusercontent.com/DomBennett/pG-lt/master/misc/pG-lt%20framework.jpg "pG-lt framework")
