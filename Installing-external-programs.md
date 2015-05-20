@@ -1,4 +1,4 @@
-*This is the hardest part of getting pG-lt setup! I can only offer help and general advice on how to get these programs installed, not many of them have simple download-and-double-click installs. So, if you don't already have them installed I'd thoroughly recommend taking your time, making yourself a cup of tea and preparing yourself for Luddite-esque anti-computer fury.*
+>This is the hardest part of getting pG-lt setup! I can only offer help and general advice on how to get these programs installed, not many of them have simple download-and-double-click installs. So, if you don't already have them installed I'd thoroughly recommend taking your time, making yourself a cup of tea and preparing yourself for Luddite-esque anti-computer fury.
 
 ## [RAxML](http://sco.h-its.org/exelixis/web/software/raxml/index.html)
 
