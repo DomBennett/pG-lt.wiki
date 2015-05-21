@@ -1,8 +1,4 @@
-* Log files
-* Changing parameters
-* Re-running folders
-* Getting stats
-* Threading
+### Command line options
 
 ```
 usage: run_pglt.py [-h] [-email EMAIL] [--restart] [--retry] [--reset]
@@ -27,3 +23,18 @@ optional arguments:
   --debug               log warnings (developer only)
   --clean               remove all pG-lt files and folders (developer only)
 ```
+
+### Reset mode
+
+### Stats output
+
+```
+  Stage    Not run    Failed    Success
+-------  ---------  --------  ---------
+      1          0        72        349
+      2          0        80        341
+      3          3        80        338
+      4          8        87        326
+```
+
+### Threading
