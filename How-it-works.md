@@ -38,4 +38,4 @@ Using these parameters `nphylos` trees are generated and saved to a file called 
 ### Framework
 
 ![pG-lt framework](https://raw.githubusercontent.com/DomBennett/pG-lt/master/misc/pG-lt%20framework.jpg "pG-lt framework")
-*pG-lt framework: Each stage has its own box, the names and download stages require internet access. The alignment and phylogeny stages can be run in parallel (either through threading or HPC). Blue boxes indicate the products of each stage, green indicate the internal products, yellow indicate the external dependencies.*
+*Each stage has its own box, the names and download stages require internet access. The alignment and phylogeny stages can be run in parallel (either through threading or HPC). Blue boxes indicate the products of each stage, green indicate the internal products, yellow indicate the external dependencies.*
