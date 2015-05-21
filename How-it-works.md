@@ -27,5 +27,15 @@ pG-lt uses a incremental seed alignment. For each gene cluster a random set of s
 
 The 'goodness' of an alignment is determined by three gene parameters: `minlen`, `mingaps` and `minoverlap`. The first is simply the total length of the alignment including overhangs. The second is the minimum number of gaps, not counting extensions, this will usually be greater for RNA sequences. The third and most important, is the minimum overlap. This is the mean number of overlapping nucleotides across the whole alignment. See [parameters](https://github.com/DomBennett/pG-lt/wiki/Parameters).
 
+### 4. Phylogeny
+
+Random alignments for each gene cluster are selected and converted into a supermatrix. This supermatrix is partitioned by gene cluster and also by codon partition if specified for that gene in the gene parameters.
+
+At the names stage an outgroup will have been identified and a taxonomic tree will have been created. If specified in parameters, these will be used to constrain the phylogeny building process. By default, the taxonomic tree is resolved from the family level up.
+
+Using these parameters `nphylos` trees are generated and saved to a file called `distribution.tre`. pG-lt also generates a majority rule consensus without branch lengths from this distribution and saves it to `consensus.tre`.
+
+
+### pG-lt framework
 
 ![pG-lt framework](https://raw.githubusercontent.com/DomBennett/pG-lt/master/misc/pG-lt%20framework.jpg "pG-lt framework")
