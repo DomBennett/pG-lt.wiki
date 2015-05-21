@@ -19,10 +19,13 @@ Sequences are downloaded from Genbank by gene by TID. Genes for download are aut
 
 pG-lt will first perform a strict search in Genbank, searching only the gene name taxonomic ID search fields. If no sequences are found, it then loosens its strictness by searching other field names. In cases, where large numbers of sequences match the search criteria (e.g. a search for humans and COI returns very large numbers of sequences), pG-lt filters out sequences by returning only those that overlap with `votesize` number of sequences using BLAST.
 
-Often, genes stored in Genbank are not overlapping, sequences may represent different sections of the same gene. To avoid this problem, pG-lt ensures that sequences downloaded overlap by using BLAST to identify unique clusters among all sequences downloaded for a single gene. Separate clusters are saved separately to prevent alignment between non-overlapping sequences. Any sequences that do not form part of a cluster are discarded.
+Often, genes stored in Genbank are not overlapping as sequences may represent different sections of the same gene. To avoid this problem, pG-lt ensures that sequences downloaded overlap by using BLAST to identify unique clusters among all sequences downloaded for a single gene. Separate clusters are saved separately to prevent alignment between non-overlapping sequences. Any sequences that do not form part of a cluster are discarded.
 
 ### 3. Alignment
 
+pG-lt uses a incremental seed alignment. For each gene cluster a random set of sequences are selected and aligned, if the alignment is successful -- as determined by the gene parameters provided -- the alignment procedure will add more sequences to the alignment, align and test the alignment until all species with gene cluster sequence are represented. This process is repeated `naligns` times for each gene cluster downloaded.
+
+The 'goodness' of an alignment is determined by three gene parameters: `minlen`, `mingaps` and `minoverlap`. The first is simply the total length of the alignment including overhangs. The second is the minimum number of gaps, not counting extensions, this will usually be greater for RNA sequences. The third and most important, is the minimum overlap. This is the mean number of overlapping nucleotides across the whole alignment. See [parameters](https://github.com/DomBennett/pG-lt/wiki/Parameters).
 
 
 ![pG-lt framework](https://raw.githubusercontent.com/DomBennett/pG-lt/master/misc/pG-lt%20framework.jpg "pG-lt framework")
