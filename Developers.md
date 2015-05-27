@@ -29,3 +29,7 @@ python setup.py test
 ### Style
 
 pG-lt uses [PEP8](https://www.python.org/dev/peps/pep-0008/) (although function names are camel case) implemented with [flake8](https://flake8.readthedocs.org/en/2.3.0/) linting.
+
+### Coverage
+
+pG-lt is on [coveralls](https://coveralls.io/r/DomBennett/pG-lt)
