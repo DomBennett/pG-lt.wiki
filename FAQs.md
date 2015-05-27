@@ -2,7 +2,7 @@
 
 I've run pG-lt in the background using `run_pglt.py -e [EMAIL] &` -- how do I know it's working?
 
-The first thing to check is the processes that are running on your machine. In UNIX systems, you can do this by typing `top` or `top -u [USERNAME]` if your running on a shared server. In the list of processes you should see the `run_pglt.py` process and verify it by its PID.
+The first thing to check is the processes that are running on your machine. In UNIX systems, you can do this by typing `top` or `top -u [USERNAME]` if you're running on a shared server. In the list of processes you should see the `run_pglt.py` process and verify it by its PID.
 
 To check that pG-lt is running successfully check the log files. For a UNIX system use your favourite command line editor or cat.
 
