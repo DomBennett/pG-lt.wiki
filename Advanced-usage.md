@@ -49,7 +49,7 @@ After an analysis has run you may want to re-run an analysis again but with diff
 
 After making changes you can then re-run the analysis again using `run_pglt.py --restart`.
 
-Typing `run_pglt.py --reset` commences an interactive program where you can edit different aspects of saved pG-lt generated folders.
+The reset mode is an interactive program and is commenced by typing `run_pglt.py --reset`.
 
 ```
 ----------------------------------------------------------------------
@@ -75,19 +75,27 @@ Typing `run_pglt.py --reset` commences an interactive program where you can edit
 Enter option number (1-5): 
 ```
 
-The reset mode will make changes in all list-folders contained within `'folders'`. To edit, which folders are edited, choose options 4.
+The reset mode will make changes in all list-folders contained within `'folders'`. To edit, which folders are edited, choose option 4.
 
-With reset mode, you can reset folders to previous stages e.g. resetting a folder to stage 2 will delete all results from stages 3 and 4. You can also change general parameters for each folder or gene parameters for each folder.
+With reset mode, you can reset folders to previous stages e.g. resetting a folder to stage 2 will delete all results from stages 3 and 4. You can also change general parameters or gene parameters for each folder.
 
 #### --retry
 
 Sometimes stages will fail for certain list-folders. For example, if there is a loss of internet connection when downloading (either locally or at the server end) then the names and download stages will fail. Or, if gene parameters are too severe, the alignment stage might fail for certain genes and list-folders.
 
-`run_pglt.py --restart` will not re-run stages that have already been shown to fail. If you've made changes to the parameters and you want to try failed stages again type: `run_pglt.py --restart --retry`.
+`run_pglt.py --restart` will not re-run stages that have already been shown to fail. If you've made changes to the parameters and you want to retry failed stages again type: `run_pglt.py --restart --retry`.
 
 #### -threads, -t
 
+pG-lt can run multiple folders at the same time by running processes in parallel -- threads. By default, pG-lt will determine how many threads your machine can handle (note, pG-lt cannot do this for Windows machines and instead defaults to 1 thread).
+
+To set the number of threads, you would like pG-lt to use, use `-t`.
+
 ### Errors and logs
+
+pG-lt records all its operations in log files. Within the parent folder, a log file is created that lists the basic parameters and progress of the current run.
+
+Via a UNIX terminal you can see the progress of your pG-lt run by typing `cat log.txt` which will print something like:
 
 ```
 ----------------------------------------------------------------------
@@ -108,6 +116,8 @@ Running stages ['1', '2']
 Working with the following [421] folders:
 ```
 
+Additionally, within each list-folder log files are produced in each stage folder. For example below is a log file for a successfully executed names stage.
+
 ```
 ----------------------------------------------------------------------
 Stage [1] started at [Friday, 05 December 2014 04:05PM]
@@ -125,4 +135,6 @@ Stage finished. Resolved [28] names including outgroup.
 Stage [1] finished at [Friday, 05 December 2014 04:06PM]
 ----------------------------------------------------------------------
 ```
+
+If a list-folder seems to have halted unexpectedly, check the log files in its stage folders to determine the cause.
 
