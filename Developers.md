@@ -4,11 +4,11 @@ Here are notes for any potential future developer.
 
 ### --debug
 
-Use this command to print more detailed statements into log files. If you want to add statements to this log-stream without affecting user log output, use `logger.debug([STATEMENT])`.
+Use this argument to print more detailed statements into log files. If you want to add statements to this log-stream without affecting user log output, use `logger.debug([STATEMENT])`.
 
 ### --clean
 
-This will delete all files and folders created by pG-lt. This is useful if you realise the changes you've made to pG-lt are wrong and you want to run it again with the same parameters.
+This argument will delete all files and folders created by pG-lt. This is useful if you realise the changes you've made to pG-lt are wrong and you want to run it again with the same parameters.
 
 ### Downloading and testing
 
