@@ -67,7 +67,7 @@ Enter option number (1-5):
 
 ```
 ----------------------------------------------------------------------
-pG-lt version None, Copyright (C) 2014 Bennett
+pG-lt version v0.1-beta, Copyright (C) 2015 Bennett
 ----------------------------------------------------------------------
 This program comes with ABSOLUTELY NO WARRANTY. This is free software,
 and you are welcome to redistribute it under certain conditions.
