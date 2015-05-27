@@ -2,6 +2,8 @@ pG-lt aims to be an automated phylogeny generating pipeline. To this end, it use
 
 pG-lt's pipeline has four stages: names resolution, sequence download, sequence alignment and phylogeny generation.
 
+![pG-lt framework](https://raw.githubusercontent.com/DomBennett/pG-lt/master/misc/pG-lt%20framework.jpg "pG-lt framework")
+*Each stage has its own box, the names and download stages require internet access. The alignment and phylogeny stages can be run in parallel (either through threading or HPC). Blue boxes indicate the products of each stage, green indicate the internal products, yellow indicate the external dependencies.*
 
 ### 1. Names resolution
 
@@ -34,8 +36,3 @@ Random alignments for each gene cluster are selected and converted into a superm
 At the names stage an outgroup will have been identified and a taxonomic tree will have been created. If specified in parameters, these will be used to constrain the phylogeny building process. By default, the taxonomic tree is resolved from the family level up.
 
 Using these parameters `nphylos` trees are generated and saved to a file called `distribution.tre`. pG-lt also generates a majority rule consensus without branch lengths from this distribution and saves it to `consensus.tre`.
-
-### Framework
-
-![pG-lt framework](https://raw.githubusercontent.com/DomBennett/pG-lt/master/misc/pG-lt%20framework.jpg "pG-lt framework")
-*Each stage has its own box, the names and download stages require internet access. The alignment and phylogeny stages can be run in parallel (either through threading or HPC). Blue boxes indicate the products of each stage, green indicate the internal products, yellow indicate the external dependencies.*
