@@ -34,6 +34,9 @@ pglt_set_dependencies.py -mafft /usr/local/bin/mafft -raxml /usr/bin/raxml -blas
 If you don't know the absolute paths to your dependencies use `which` on a UNIX system and `where` on a Windows machine e.g.
 
 ```{bash}
+# list each one
 (mpe)MacBook-Air:examples djb208$ which mafft
 /usr/local/bin/mafft
+# or all in one go
+pglt_set_dependencies.py -mafft $(which mafft) -raxml $(which raxml) -blast $(which blastn)
 ``` 
