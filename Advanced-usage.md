@@ -26,6 +26,30 @@ optional arguments:
 
 ### Reset mode
 
+```
+----------------------------------------------------------------------
+
+                              RESET MODE                              
+----------------------------------------------------------------------
+
+    Options:
+    1 - Reset to previous stage for all in `folders`
+    2 - Change general parameters for all in `folders`
+    3 - Change gene parameters for all in `folders`
+    4 - Specify `folders` and return to these options
+    5 - Restore to defaults for all in `folders`
+
+    By default, `folders` is a list of all pG-lt generated folders in current
+    directory. To specify the folders for which you want to change settings,
+    select option 4.
+
+    Current directory: [WORKING_DIR]
+
+    To exit, press ctrl+c at any time.
+    
+Enter option number (1-5): 
+```
+
 ### Stats output
 
 ```
