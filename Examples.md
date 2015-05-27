@@ -32,3 +32,14 @@ The examples are set-up to be fast, they will only generate 10 phylogenies per l
 ```
 
 To run the examples, you will need to click [here](https://github.com/DomBennett/pG-lt/archive/master.zip) to download the zipped pG-lt repo. Unzip the downloaded folder, and navigate to `examples/` and then type `run_pglt.py -e [YOUR EMAIL]` to run the examples.
+
+Or alternatively via UNIX terminal:
+
+```{bash}
+# clone repo
+git clone https://github.com/DomBennett/pG-lt.git
+# move into examples folder
+cd pG-lt/examples
+# run the examples (use & to run in background)
+run_pglt.py -e [YOUR EMAIL] &
+```
