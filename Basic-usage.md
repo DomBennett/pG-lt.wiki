@@ -51,3 +51,5 @@ The distributions of generated trees are held in `distirbution.tre` and the majo
 And.... that's it!
 
 See the [advanced section](https://github.com/DomBennett/pG-lt/wiki/Advanced-usage) for more details of how to change parameters and re-run code.
+
+Or see the [example section](https://github.com/DomBennett/pG-lt/wiki/Examples) to try out pG-lt using set-up names and folders.
