@@ -10,10 +10,11 @@ To run `pglt_farm.py` you will need to have set-up folders and performed stages 
 #PBS -l walltime=00:01:00
 
 # ensure relevant modules are loaded e.g. mpi, intel-suite ...
+# ensure farm script path is added
 # to run: qsub -v folder='abs_path_to_parent_folder' 'script_name'.sh
 
 # find pglt_farm.py in $PATH
-FARMSCRIPT=`which pglt_farm.py`
+FARMSCRIPT='path/to/farm/script'
 # run $FARMSCRIPT with an absolute path to a parent folder
 FOLDER=${folder}
 echo 'Running with' $FOLDER
