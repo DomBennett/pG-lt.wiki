@@ -27,3 +27,4 @@ If the above didn't make much sense to you or you want to find out more. Visit t
 * [How it works](https://github.com/DomBennett/pG-lt/wiki/How-it-works)
 * [Parameter descriptions](https://github.com/DomBennett/pG-lt/wiki/Parameters)
 * [Running on the HPC](https://github.com/DomBennett/pG-lt/wiki/HPC)
+* [FAQs](https://github.com/DomBennett/pG-lt/wiki/FAQs)
