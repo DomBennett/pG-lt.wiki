@@ -27,7 +27,11 @@ Often, genes stored in Genbank are not overlapping as sequences may represent di
 
 pG-lt uses a incremental seed alignment. For each gene cluster a random set of sequences are selected and aligned, if the alignment is successful -- as determined by the gene parameters provided -- the alignment procedure will add more sequences to the alignment, align and test the alignment until all species with gene cluster sequence are represented. This process is repeated `naligns` times for each gene cluster downloaded.
 
-The 'goodness' of an alignment is determined by three gene parameters: `minlen`, `mingaps` and `minoverlap`. The first is simply the total length of the alignment including overhangs. The second is the minimum number of gaps, not counting extensions, this will usually be greater for RNA sequences. The third and most important, is the minimum overlap. This is the mean number of overlapping nucleotides across the whole alignment. See [parameters](https://github.com/DomBennett/pG-lt/wiki/Parameters).
+The 'goodness' of an alignment is determined by three gene parameters: `minlen`, `maxgaps` and `minoverlap`. The first is simply the total length of the alignment including overhangs. The second is the minimum number of gaps, not counting extensions, this will usually be greater for RNA sequences. The third and most important, is the minimum overlap. This is the mean number of overlapping nucleotides across the whole alignment. See [parameters](https://github.com/DomBennett/pG-lt/wiki/Parameters).
+
+To give an example, below are three examples of alignments with each of the keys stats reported length: (L), number of gaps (G) and overlap (O). Each sequence is 20 nucleotides. Overlap measures the number of nucleotides of a sequence that overlap with other sequences in the alignment. Imagining that `maxgaps` is 5 and `minoverlap` is 15, then alignments A and C pass, while B and D fail. Although B and C have the same number of gaps across the alignment, C just passes because its gaps are spread across two sequences rather than one. D fails on two counts: too many gaps and too little overlap.
+
+![Alignment check](https://raw.githubusercontent.com/DomBennett/pG-lt/master/misc/alignment-check.jpg "Alignment check")
 
 ### 4. Phylogeny
 
