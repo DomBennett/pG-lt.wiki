@@ -35,8 +35,10 @@ To give an example, below are three examples of alignments with each of the keys
 
 ### 4. Phylogeny
 
-Random alignments for each gene cluster are selected and converted into a supermatrix. This supermatrix is partitioned by gene cluster and also by codon partition if specified for that gene in the gene parameters.
+Random alignments for each gene cluster are selected and converted into a supermatrix. This supermatrix is partitioned by gene cluster and also by codon partition if specified in the gene parameters.
 
 At the names stage an outgroup will have been identified and a taxonomic tree will have been created. If specified in parameters, these will be used to constrain the phylogeny building process. By default, the taxonomic tree is resolved from the family level up.
 
 Using these parameters `nphylos` trees are generated and saved to a file called `distribution.tre`. pG-lt also generates a majority rule consensus without branch lengths from this distribution and saves it to `consensus.tre`.
+
+Poor trees are filtered using the `rttstat` -- see [parameters](https://github.com/DomBennett/pG-lt/wiki/Parameters). If a tree has very high root-to-tip (rtt) variance than it's likely the phylogeny is poor usually because of alignment errors. pG-lt measures the standard deviation of the rtt (this is what the `rttstat` is) and, by default, ignores trees whose variance is greater than 0.5.
