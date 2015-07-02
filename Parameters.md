@@ -32,7 +32,7 @@ These parameters are provided by saving them in a comma-separated text file call
 * `taxid`: NCBI taxonomic ID of the group.
 * `minlen`: the minimum length for a sequence downloaded.
 * `maxlen`: the maximum length for a sequence downloaded.
-* `mingaps`: the minimum number of gaps (ignoring extensions).
+* `maxgaps`: the maximum number of gaps (ignoring extensions).
 * `minoverlap`: the minimum average number of overlapping sequences over the whole alignment.
 * `maxfails`: the maximum number of times a sequence has participated in a failed alignment before it is dropped from the iterative alignment process.
 * `maxtrys`: the maximum number of attempts to align the gene before giving up.
