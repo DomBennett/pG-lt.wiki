@@ -1,9 +1,12 @@
+## How does it work?
+
 pG-lt aims to be an automated phylogeny generating pipeline. To this end, it uses an approach to phylogeny generation called 'Mass Phylogeny Estimation'. This is essentially a bootstrap approach, that avoids the influence of poor or mis-labeled sequences; makes use of the full range of available sequence data; accounts for alignment and phylogeny generating errors by downloading multiple sequences, generating multiple alignments and from these creating distributions of phylogenies.
 
 pG-lt's pipeline has four stages: names resolution, sequence download, sequence alignment and phylogeny generation.
 
 ![pG-lt framework](https://raw.githubusercontent.com/DomBennett/pG-lt/master/misc/pG-lt%20framework.jpg "pG-lt framework")
-*Each stage has its own box, the names and download stages require internet access. The alignment and phylogeny stages can be run in parallel (either through threading or HPC). Blue boxes indicate the products of each stage, green indicate the internal products, yellow indicate the external dependencies.*
+
+**Figure 1**: *Each stage has its own box, the names and download stages require internet access. The alignment and phylogeny stages can be run in parallel (either through threading or HPC). Blue boxes indicate the products of each stage, green indicate the internal products, yellow indicate the external dependencies.*
 
 ### 1. Names resolution
 
@@ -27,11 +30,11 @@ Often, genes stored in Genbank are not overlapping as sequences may represent di
 
 pG-lt uses a incremental seed alignment. For each gene cluster a random set of sequences are selected and aligned, if the alignment is successful -- as determined by the gene parameters provided -- the alignment procedure will add more sequences to the alignment, align and test the alignment until all species with gene cluster sequence are represented. This process is repeated `naligns` times for each gene cluster downloaded.
 
-The 'goodness' of an alignment is determined by three gene parameters: `minlen`, `maxgaps` and `minoverlap`. The first is simply the total length of the alignment including overhangs. The second is the minimum number of gaps, not counting extensions, this will usually be greater for RNA sequences. The third and most important, is the minimum overlap. This is the mean number of overlapping nucleotides across the whole alignment. See [parameters](https://github.com/DomBennett/pG-lt/wiki/Parameters).
-
-To give an example, below are three examples of alignments with each of the keys stats reported length: (L), number of gaps (G) and overlap (O). Each sequence is 20 nucleotides. Overlap measures the number of nucleotides of a sequence that overlap with other sequences in the alignment. Imagining that `maxgaps` is 5 and `minoverlap` is 15, then alignments A and C pass, while B and D fail. Although B and C have the same number of gaps across the alignment, C just passes because its gaps are spread across two sequences rather than one. D fails on two counts: too many gaps and too little overlap.
+The 'goodness' of an alignment is determined by three gene parameters: `minlen`, `maxgaps` and `minoverlap`. The first is simply the total length of the alignment including overhangs. The second is the minimum number of gaps, not counting extensions, this will usually be greater for RNA sequences. The third and most important, is the minimum overlap. This is the mean number of overlapping nucleotides across the whole alignment. See [parameters](https://github.com/DomBennett/pG-lt/wiki/Parameters) and example below.
 
 ![Alignment check](https://raw.githubusercontent.com/DomBennett/pG-lt/master/misc/alignment-check.jpg "Alignment check")
+
+**Figure 2**. *Three examples of alignments with each of the keys stats reported length: (L), number of gaps (G) and overlap (O). Each sequence is 20 nucleotides. Overlap measures the number of nucleotides of a sequence that overlap with other sequences in the alignment. Imagining that `maxgaps` is 5 and `minoverlap` is 15, then alignments A and C pass, while B and D fail. Although B and C have the same number of gaps across the alignment, C just passes because its gaps are spread across two sequences rather than one. D fails on two counts: too many gaps and too little overlap.*
 
 ### 4. Phylogeny
 
@@ -41,4 +44,5 @@ At the names stage an outgroup will have been identified and a taxonomic tree wi
 
 Using these parameters `nphylos` trees are generated and saved to a file called `distribution.tre`. pG-lt also generates a majority rule consensus without branch lengths from this distribution and saves it to `consensus.tre`.
 
-Poor trees are filtered using the `rttstat` -- see [parameters](https://github.com/DomBennett/pG-lt/wiki/Parameters). If a tree has very high root-to-tip (rtt) variance than it's likely the phylogeny is poor usually because of alignment errors. pG-lt measures the standard deviation of the rtt (this is what the `rttstat` is) and, by default, ignores trees whose variance is greater than 0.5.
+Poor trees are filtered using the `rttstat` -- see [parameters](https://github.com/DomBennett/pG-lt/wiki/Parameters). If a tree has very high root-to-tip (rtt) variance than it's likely the phylogeny is poor because it implies every species has evolved at extremely different rates. Whereas, in fact it is more likely that there has been an alignment error making some species appear to have changed a lot more quickly than others. By default, pG-lt ignores all trees whose `rttstat` (calculated as the coefficient of variation of root-to-tip distances) is greater than 0.5, as this is the maximum found for sampled trees from TreeBase.
+
