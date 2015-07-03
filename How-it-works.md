@@ -17,6 +17,10 @@ At this stage, pG-lt will use the downloaded taxonomic information for each name
 
 pG-lt uses the python package `taxon-names-resovler` at this stage. For more details on how it works, visit its [wiki](https://github.com/DomBennett/TaxonNamesResolver/wiki/How-does-it-work%3F).
 
+![TIDs](https://raw.githubusercontent.com/DomBennett/TaxonNamesResolver/master/example.jpg "Determining the TIDs")
+
+**Figure 2**: *If these names in this taxonomic tree were used to generate a phylogenetic tree (disclaimer: these names are purely demonstrative, a phylogeny can't really be made with them!), then for B.subtilis the TID would be 2 (Eubacteria), A thaliana 33090 (Viridiplantae), C. tytonis 311790 (Afrotheria) etc.*
+
 ### 2. Download
 
 Sequences are downloaded from Genbank by gene by TID. Genes for download are automatically identified by pG-lt using the default [gene parameters](https://github.com/DomBennett/pG-lt/blob/master/pglt/gene_parameters.csv), if none are given.
@@ -32,7 +36,7 @@ pG-lt uses a incremental seed alignment. For each gene cluster a random set of s
 The 'goodness' of an alignment is determined by three gene parameters: `minlen`, `maxgaps` and `minoverlap`. The first is simply the total length of the alignment including overhangs. The second is the minimum number of gaps, not counting extensions, this will usually be greater for RNA sequences. The third and most important, is the minimum overlap. This is the mean number of overlapping nucleotides across the whole alignment. See [parameters](https://github.com/DomBennett/pG-lt/wiki/Parameters) and example below.
 
 ![Alignment check](https://raw.githubusercontent.com/DomBennett/pG-lt/master/misc/alignment-check.jpg "Alignment check")
-**Figure 2**. *Three examples of alignments with each of the keys stats reported length: (L), number of gaps (G) and overlap (O). Each sequence is 20 nucleotides. Overlap measures the number of nucleotides of a sequence that overlap with other sequences in the alignment. Imagining that `maxgaps` is 5 and `minoverlap` is 15, then alignments A and C pass, while B and D fail. Although B and C have the same number of gaps across the alignment, C just passes because its gaps are spread across two sequences rather than one. D fails on two counts: too many gaps and too little overlap.*
+**Figure 3**. *Three examples of alignments with each of the keys stats reported length: (L), number of gaps (G) and overlap (O). Each sequence is 20 nucleotides. Overlap measures the number of nucleotides of a sequence that overlap with other sequences in the alignment. Imagining that `maxgaps` is 5 and `minoverlap` is 15, then alignments A and C pass, while B and D fail. Although B and C have the same number of gaps across the alignment, C just passes because its gaps are spread across two sequences rather than one. D fails on two counts: too many gaps and too little overlap.*
 
 ### 4. Phylogeny
 
@@ -45,4 +49,4 @@ Using these parameters `nphylos` trees are generated and saved to a file called 
 Poor trees are filtered using the `rttstat` -- see [parameters](https://github.com/DomBennett/pG-lt/wiki/Parameters). If a tree has very high root-to-tip (rtt) variance than it's likely the phylogeny is poor because it implies every species has evolved at extremely different rates. Whereas, in fact it is more likely that there has been an alignment error making some species appear to have changed a lot more quickly than others. By default, pG-lt ignores all trees whose `rttstat` (calculated as the coefficient of variation of root-to-tip distances) is greater than 0.5, as this is the maximum found for sampled trees from TreeBase.
 
 ![RTT-stat-demo](https://raw.githubusercontent.com/DomBennett/pG-lt/master/misc/rtt-stat-demo.jpeg "Demonstrating the RTT stat")
-**Figure 3**. *Two examples of trees where the root-to-tip (RTT) variance differs markedly. On left, a near ultrametric tree whose `rttstat` is less than 0.01 (0 means no variance). On right, two species have 'changed' at a much fast rate than others in the tree, leading to high RTT variance.*
+**Figure 4**. *Two examples of trees where the root-to-tip (RTT) variance differs markedly. On left, a near ultrametric tree whose `rttstat` is less than 0.01 (0 means no variance). On right, two species have 'changed' at a much fast rate than others in the tree, leading to high RTT variance.*
