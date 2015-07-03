@@ -1,6 +1,6 @@
 ## How to install a pG-lt
 
-**Requirements**
+**Required python libraries**
 
 * Python 2.7 (on UNIX systems by default, else see [Windows installation instructions](https://www.python.org/downloads/windows/))
 * [dendropy](https://pythonhosted.org/DendroPy/) library
