@@ -1,3 +1,5 @@
+Running on a HPC
+
 pG-lt can be run on a High Performance Cluster (HPC) using [open MPI](http://www.open-mpi.org/).
 
 pG-lt can run a 'coarse grain' parallelisation by running each of the list folders separately. An example task farm script written in python can be found in this repo, [pglt_farm.py](https://github.com/DomBennett/pG-lt/blob/master/misc/pglt_farm.py).
