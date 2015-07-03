@@ -1,6 +1,8 @@
+### Running the examples
+
 [Here](https://github.com/DomBennett/pG-lt/tree/master/examples) you will find folders containing taxonomic names of birds, bees, mammals, plants and reptiles step up for running pG-lt. You will also find the expected tree for the names given.
 
-The examples are set-up to be fast, they will only generate 10 phylogenies per list of names.
+The examples are set-up to be fast, they will only generate 10 phylogenies per list of names. Their folder structure is as follows:
 
 ```
 -- examples/
@@ -31,7 +33,7 @@ The examples are set-up to be fast, they will only generate 10 phylogenies per l
             -- expected.tre
 ```
 
-To run the examples, you will need to click [here](https://github.com/DomBennett/pG-lt/archive/master.zip) to download the zipped pG-lt repo. Unzip the downloaded folder, and navigate to `examples/` and then type `run_pglt.py -e [YOUR EMAIL]` to run the examples.
+If you have not already downloaded the Git repo, you can do so by clicking on the 'Download' link in the footer, or with git clone. Unzip the downloaded folder, and navigate to `examples/` and then type `run_pglt.py -e [YOUR EMAIL]` to run the examples.
 
 Or alternatively via UNIX terminal:
 
@@ -43,3 +45,5 @@ cd pG-lt/examples
 # run the examples (use & to run in background)
 run_pglt.py -e [YOUR EMAIL] &
 ```
+
+If you want to increase the number of trees generated, the number of alignments or anything else, you can add new lines to the parameters and gene_parameters CSVs provided -- see [parameter descriptions](https://github.com/DomBennett/pG-lt/wiki/Parameters) for more info.
