@@ -23,7 +23,7 @@ pglt_set_dependencies.py -mafft [PATH TO MAFFT] -blastn [PATH TO BLASTN] -raxml 
 run_pglt.py -e [YOUR EMAIL ADDRESS] &
 ```
 
-To learn more click on the links on the right -->
+Baffled? To learn more click on the links on the right -->
 
 **Features**
 
