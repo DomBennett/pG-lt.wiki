@@ -1,4 +1,4 @@
-Running on a HPC
+### Running on a HPC
 
 pG-lt can be run on a High Performance Cluster (HPC) using [open MPI](http://www.open-mpi.org/).
 
@@ -22,3 +22,5 @@ FOLDER=${folder}
 echo 'Running with' $FOLDER
 mpiexec python $FARMSCRIPT $FOLDER
 ```
+
+Stages 1 and 2 can't be run in parallel because of request limits on the NCBI server.
