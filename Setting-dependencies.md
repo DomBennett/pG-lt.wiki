@@ -4,7 +4,7 @@ pG-lt requires external programs to run its pipeline. These are:
 * [RAxML](https://github.com/stamatak/standard-RAxML)
 * [BLASTN](http://blast.ncbi.nlm.nih.gov/Blast.cgi)
 
-For details on how to install these, see [installing dependencies](https://github.com/DomBennett/pG-lt/wiki/Installing-dependencies).
+For help on how to install these, see [installing dependencies](https://github.com/DomBennett/pG-lt/wiki/Installing-dependencies).
 
 To tell pG-lt where these dependencies are installed on your machine, use `pglt_set_dependencies.py`. Running it by itself will show what dependencies pG-lt already knows about. On my machine it displays this information:
 
