@@ -1,6 +1,6 @@
 ### Set-up
 * [Installation](https://github.com/DomBennett/pG-lt/wiki/Installation)
-* [Installing external programs](https://github.com/DomBennett/pG-lt/wiki/Installing-external-programs)
+* [Installing dependencies](https://github.com/DomBennett/pG-lt/wiki/Installing-dependencies)
 * [Setting dependencies](https://github.com/DomBennett/pG-lt/wiki/Setting-dependencies)
 
 ### Usage
