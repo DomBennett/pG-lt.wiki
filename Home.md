@@ -40,8 +40,9 @@ Baffled? To learn more click on the links on the right -->
 
 **External dependencies**
 
-* Alignment tools: [MAFFT][mafft] and stand-alone [BLAST][blast]
-* Phylogeny tools: [RAxML][raxml]
+* [MAFFT][mafft]
+* [stand-alone BLAST][blast]
+* [RAxML][raxml]
 
 **Current version**
 
