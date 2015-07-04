@@ -1,3 +1,7 @@
+## How would I re-run a single folder?
+
+If pG-lt's pipeline has completed for an entire set of folders, you may want to re-run a single folder (e.g. to retry with more alignments/phylogenies). Taking the [`examples`]() as an example, let's say you want to re-run just the mammal folder from the alignment stage. In the parent folder, type `run_pglt.py --reset`. This will present you with the reseter mode. Select the 4th option to change which folders to change, type in 'mammal'. Then select the 1st option and type 2 to reset the mammal folder to having just completed the download stage.
+
 ### How do I know pG-lt is running?
 
 I've run pG-lt in the background using `run_pglt.py -e [EMAIL] &` -- how do I know it's working?
