@@ -13,7 +13,7 @@ These parameters are provided by saving them in a comma-separated text file call
 * `maxtrys`: the maximum number of sequential failures to produce trees in the phylogeny stage before quitting. Default 1000.
 * `rttstat`: the maximum variance in the root-to-tip distances expected for a phylogeny as measured by the coefficient of variation. Default 0.5 (as determined [here](https://github.com/DomBennett/PREDICTS-PD/blob/master/sanity_checks/rtt_stats.R))
 * `constraint`: whether or not to constrain the trees by NCBI's taxonomy. 1 - without, 2 - with, 3 - both. Default 3.
-* `minspecies`: the minimum number of species from which to build a tree. Minimum 5. Default 5.
+* `minspecies`: the minimum number of species for which to build a tree. Minimum 5. Default 5.
 * `minspecies_gene`: the minimum number of species per gene. Minimum 5. Default 5.
 * `minnseqs_gene`: the minimum number of sequences per gene. Minimum 1. Default 1.
 * `target_ngenes`: the target number of genes to download sequences for. pG-lt aims to download only the genes that represent as many names as possible. Sometimes there may be many genes which have sequences but represent few names. To prevent unnecessary downloads and speed the download stage set this to a low number. Default 6.
