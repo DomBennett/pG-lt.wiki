@@ -55,7 +55,7 @@ If you want to increase the number of trees generated, the number of alignments 
 
 ### Examples' results
 
-The examples were created by taking random samples of names from large, published species-level phylogenies. All not perfect, with just 10 alignments and phylogenies you are able to generate trees very similar to published trees:
+The examples were created by taking random samples of names from large, published species-level phylogenies. Although not perfect, with just 10 alignments and phylogenies you are able to generate trees very similar to published trees:
 
 
 **Bees example**
