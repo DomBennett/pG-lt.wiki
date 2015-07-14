@@ -24,13 +24,14 @@ The pG-lt python package is organised into `stage` and `tools` modules. Each sta
         -- phylogeny_tools.py  # Generator class et al for generating supermatrices and running RAxML
         -- special_tools.py  # Misc functions
         -- reseter_tools.py  # Reseter class for modifying already-run folders
-   -- dependencies.p  # dictionary of SYSPATHs to BLAST, MAFFT and RAxML
+   -- dependencies.p  # dictionary of SYSPATHs to BLAST, MAFFT and RAxML (initially empty)
    -- gene_parameters.csv  # default gene parameters in .csv
    -- parameters.csv  # default parameters in .csv
 -- run_pglt.py  # global script for running pG-lt
+-- set_dependencies.py  # fill dependencies.p dictionary
 ```
 
-I use `.csv` files for providing parameters because these are user friendly files that anyone can use.
+I use `.csv` files for providing parameters because these are user friendly files that anyone can use. Note, please do not commit changes to `dependencies.p`, it should always be an empty dictionary that is then filled with `set_dependencies.py`.
 
 **tempfiles/**
 
