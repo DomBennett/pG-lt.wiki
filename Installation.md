@@ -40,5 +40,5 @@ Alternatively, if you do not have Git installed, click this [link](https://githu
 When pG-lt is installed you should be able to type `run_pglt.py --details` to see the version and details about the program. (For Windows uses, if running these commands opens a text editor, you'll need to change the default program for running `.py` files. Right click on a `.py`, select properties and change default program to python.)
 
 After installation, you will now have to set the external dependencies (non-python library programs).
-* [Installing external programs](https://github.com/DomBennett/pG-lt/wiki/Installing-dependencies)
+* [Installing dependencies](https://github.com/DomBennett/pG-lt/wiki/Installing-dependencies)
 * [Setting dependencies](https://github.com/DomBennett/pG-lt/wiki/Setting-dependencies)
