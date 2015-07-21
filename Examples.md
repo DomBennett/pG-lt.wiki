@@ -38,7 +38,7 @@ The examples are set-up to be fast, they will only generate 10 phylogenies per l
             -- comp.jpeg
 ```
 
-If you have not already downloaded the Git repo, you can do so by clicking on the 'Download' link in the footer, or with git clone. Unzip the downloaded folder, and navigate to `examples/` and then type `run_pglt.py -e [YOUR EMAIL]` to run the examples.
+If you have not already downloaded the Git repo, you can do so by clicking on the 'Download' link in the footer of this page, or with git clone. Unzip the downloaded folder, and navigate to `examples/` and then type `run_pglt.py -e [YOUR EMAIL]` to run the examples.
 
 Or alternatively via UNIX terminal:
 
