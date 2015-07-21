@@ -14,5 +14,6 @@
 
 ### Advanced topics
 * [Advanced usage](https://github.com/DomBennett/pG-lt/wiki/Advanced-usage)
-* [Running on the HPC](https://github.com/DomBennett/pG-lt/wiki/HPC)
+* [Threading](https://github.com/DomBennett/pG-lt/wiki/Threading)
+* [HPC](https://github.com/DomBennett/pG-lt/wiki/HPC)
 * [Developing pG-lt](https://github.com/DomBennett/pG-lt/wiki/Developing-pG-lt)
