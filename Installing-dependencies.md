@@ -6,6 +6,8 @@ If you have RAxML, MAFFT and BLAST+ on your machine, you can skip this step and 
 
 #### [RAxML](http://sco.h-its.org/exelixis/web/software/raxml/index.html)
 
+pG-lt can work with both sequential and pthreads versions of RAxML (not MPI version!), which one to choose depends on how you want to parallelise your pipeline. The sequential version does not run in parallel (1 thread) while the pthreads version does (2+ threads). I would recommend the pthreads version, as pG-lt by default will provide 2 threads per `list_folder`, as 2 threads is optimal for MAFFT. For more details see [threading](https://github.com/DomBennett/pG-lt/wiki/Threading) and [HPC](https://github.com/DomBennett/pG-lt/wiki/HPC).
+
 **UNIX**
 
 For Mac users see [RAxML in five steps for OS X](http://www.sfu.ca/biology2/staff/dc/raxml/).
