@@ -1,3 +1,5 @@
+*For large scale parallelisation of pG-lt, see the page on using the [HPC]().*
+
 Threading refers to the running of multiple processes in parallel on a single core in order to reduce runtime. If you're not running Windows, pG-lt will detect the number of CPUs on your machine automatically and minimise the time needed for it to run. If you wish to specify the number of threads pG-lt uses, use the `-t` argument. The more threads provided, the faster a set of folders can be completed. But if you run a program with more threads than CPUs on your computer, this will cause overloading.
 
 pG-lt runs parallelisation at two levels: the folder-level and the within-folder-level. The within-folder-level is produced by the parallelisation methods of MAFFT and RAxML (pthreads version only). The names and download stage cannot be run in parallel as there are limits on the number of URL requests to online servers, pG-lt will always run these stages sequentially. Increasing the number of threads at the within-folder-level reduces the number of folders that can be run at the same time.
@@ -19,5 +21,3 @@ pG-lt should always state the number of threads it is using in the log file.
 |4|10|4|2|1|
 |3|10|3|3|1|
 |1|11|1|10|1|
-
-For large scale parallelisation of pG-lt, see the page on using the [HPC]().
