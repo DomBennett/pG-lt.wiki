@@ -1,4 +1,4 @@
-## How to install a pG-lt
+## How to install pG-lt
 
 **Required python libraries**
 
