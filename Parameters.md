@@ -2,7 +2,7 @@
 
 ## General parameters
 
-These parameters are provided by saving them in a comma-separated text file called `parameters.csv` in every `list_folder`. All or none of the parameters may be provided. Any missing will revert to defaults. The file must have 'Parameter' and 'Value' column headings. Parameter names must match exactlty those given below. Use the default [`parameters.csv`](https://github.com/DomBennett/pG-lt/blob/master/pglt/parameters.csv) as a template.
+These parameters are provided by saving them in a comma-separated text file called `parameters.csv` in every `list_folder`. All or none of the parameters may be provided. Any missing will revert to defaults. The file must have 'Parameter' and 'Value' column headings. Parameter names must match exactly those given below. Use the default [`parameters.csv`](https://github.com/DomBennett/pG-lt/blob/master/pglt/parameters.csv) as a template.
 
 * `nseqs`: the maximum number of sequences to download for each name for each gene. Default 100.
 * `naligns`: the number of alignments to create for each gene. Default 100.
