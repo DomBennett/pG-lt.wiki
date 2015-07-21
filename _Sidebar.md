@@ -13,7 +13,8 @@
 * [Parameter descriptions](https://github.com/DomBennett/pG-lt/wiki/Parameters)
 
 ### Advanced topics
-* [Advanced usage](https://github.com/DomBennett/pG-lt/wiki/Advanced-usage)
+* [Logging](https://github.com/DomBennett/pG-lt/wiki/Logging)
+* [Command-line option](https://github.com/DomBennett/pG-lt/wiki/Command-line-options)
 * [Threading](https://github.com/DomBennett/pG-lt/wiki/Threading)
 * [HPC](https://github.com/DomBennett/pG-lt/wiki/HPC)
 * [Developing pG-lt](https://github.com/DomBennett/pG-lt/wiki/Developing-pG-lt)
