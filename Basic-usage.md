@@ -46,10 +46,6 @@ After a successful run, you will find the results of each stage saved in stage f
             -- taxontree.tre
 ```
 
-The distributions of generated trees are held in `distirbution.tre` and the majority-rule consensus tree (without branch lengths) is held in `consensus.tre`
+The distributions of generated trees are held in `distirbution.tre` and the majority-rule consensus tree (without branch lengths) is held in `consensus.tre` And.... that's it!
 
-And.... that's it!
-
-See the [advanced section](https://github.com/DomBennett/pG-lt/wiki/Advanced-usage) for more details of how to change parameters and re-run code.
-
-Or see the [example section](https://github.com/DomBennett/pG-lt/wiki/Examples) to try out pG-lt using set-up names and folders.
+See the pages in the advanced section for more details of how to change parameters and re-run code. Or see the [example section](https://github.com/DomBennett/pG-lt/wiki/Examples) to try out pG-lt using set-up names and folders.
