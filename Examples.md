@@ -72,11 +72,8 @@ The examples were created by taking random samples of names from large, publishe
 
 **Plant example**
 ![Plant trees](https://raw.githubusercontent.com/DomBennett/pG-lt/master/examples/plant/comp.jpeg "Plant trees")
->Above trees generated with pG-lt (0.1-beta) in 07/2015 using examples files provided.
 
->Names missing in pG-lt tree (this is especially true for 'reptile' tree) due to GNR not being able to find them. This may be due to names not having DNA data on GenBank or the use of a non-official synonym. For example, *Alopex lagopus* is now referred to as *Vuples lagopus* hence why it is not in pG-lt generated mammal tree. This issue will soon be fixed once GNR starts working with synonyms ([Git issue logged](https://github.com/GlobalNamesArchitecture/gni/issues/34)).
-
->Note: published trees are not definitive, they can have errors too.
+>Above trees generated with pG-lt (0.1-beta) in 07/2015 using examples files provided. Note: published trees are not definitive, they can have errors too.
 
 **References**:
 
