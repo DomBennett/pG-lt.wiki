@@ -21,7 +21,9 @@ echo 'Running with' $FOLDER
 mpiexec python $FARMSCRIPT $FOLDER
 ```
 
-The PBS script `select=1:ncpus=12:mpiprocs=6:ompthreads=2` selects one core of 12 CPUs. For each CPU, it runs a single process which requires 2 threads (2x6=12). In this case, a process is the running of a single `list_folder`, running both MAFFT and RAxML in parallel with 2 threads. N.B. make sure your using the pthreads version of RAxML if you do this, otherwise use `select=1:ncpus=12:mpiprocs=12:ompthreads=1` to run 12 `list_folders` in parallel making sure `-threads` is 1.
+The PBS script `select=1:ncpus=12:mpiprocs=6:ompthreads=2` selects one core of 12 CPUs. For each CPU, it runs a single process which requires 2 threads (2x6=12). In this case, a process is the running of a single `list_folder`, running both MAFFT and RAxML in parallel with 2 threads.
+
+> Beware: the pthreads version of RAxML will always require 2+ threads. If you try and run a PBS script with one CPU per folder using the pthreads version you will overload the nodes.
 
 This, `walltime=24:00:00`, will mean the pG-lt pipeline will run for only 1 day. If the pipeline does not complete in that time, you can simply submit the script again. pG-lt is cummulative and will automatically restart from where it last stopped. Use the `--reset` tool to force pG-lt to re-run stages.
 
