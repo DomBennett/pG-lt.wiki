@@ -14,7 +14,7 @@ pG-lt is a member of the [phyloGenerator][pG] family.
 
 For a basic install and run, type the following in a UNIX shell:
 
-```{bash}
+```bash
 # download and install the pG-lt python package
 pip install pglt
 # set dependencies
