@@ -14,8 +14,8 @@ For Mac users see [RAxML in five steps for OS X](http://www.sfu.ca/biology2/staf
 
 For Ubuntu users you can simply:
 
-```{bash}
-sudo apt-get install raxmlHPC
+```bash
+sudo apt-get install raxml
 ```
 
 (But this above may not install the latest version of RAxML.)
@@ -36,7 +36,7 @@ For Mac users you can install using `.pkg` available [here](http://mafft.cbrc.jp
 
 For Ubuntu users you can:
 
-```{bash}
+```bash
 sudo apt-get install mafft
 ```
 
@@ -44,7 +44,7 @@ Otherwise follow these [instructions](http://mafft.cbrc.jp/alignment/software/li
 
 Once installed use each of the following to point pG-lt to the installations of the different MAFFT executables:
 
-```{bash}
+```bash
 # for mafft
 pglt_set_dependencies.py -mafft [PATH-TO-MAFFT]
 # for mafft-xinsi
