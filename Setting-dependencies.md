@@ -27,13 +27,13 @@ To tell pG-lt where these dependencies are, you must run `pglt_set_dependencies.
 
 For example, to set the above dependencies on my machine I typed:
 
-```{bash}
+```bash
 pglt_set_dependencies.py -mafft /usr/local/bin/mafft -raxml /usr/bin/raxml -blast /usr/local/ncbi/blast/bin/blastn
 ```
 
 If you don't know the absolute paths to your dependencies use `which` on a UNIX system and `where` on a Windows machine e.g.
 
-```{bash}
+```bash
 # list each one
 (mpe)MacBook-Air:examples djb208$ which mafft
 /usr/local/bin/mafft
